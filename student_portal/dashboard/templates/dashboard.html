@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container mt-5">
+  <h2>Dashboard</h2>
+  <p><strong>Attendance:</strong> {{ attendance }}%</p>
+  <h4>Grades:</h4>
+  <ul>
+    {% for subject, grade in grades.items %}
+      <li>{{ subject }}: {{ grade }}</li>
+    {% endfor %}
+  </ul>
+</div>
+{% endblock %}
