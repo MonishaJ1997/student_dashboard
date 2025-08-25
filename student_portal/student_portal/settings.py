@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-p%e4m!l00&*+_wa68(jft55mpl&(^n=8or=@7pvjs$9-jdpsbl
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["*"]
 
 
 # Application definition
@@ -135,3 +135,4 @@ MESSAGE_TAGS = {
     messages.WARNING: 'warning',
     messages.ERROR: 'danger',
 }
+
